@@ -1,0 +1,24 @@
+fun factorial(n) = {
+    if (n < 1) {
+        output = 1;
+    } else {
+        output = n * factorial(n - 1);
+    }
+} output;
+
+fun addThree(a, b, c) = {
+} a + b + c;
+
+{
+    print("Testing Factorial of 5:");
+    print(factorial(5));
+
+    print("Testing Add Function (10+20+30):");
+    print(addThree(10, 20, 30));
+    
+    print("Testing Scoping (Should print 100, then 120):");
+    x = 100;
+    print(x);
+    val = factorial(3); 
+    print(x + 20);
+}
